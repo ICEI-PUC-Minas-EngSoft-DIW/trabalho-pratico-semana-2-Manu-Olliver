@@ -1,0 +1,53 @@
+
+.foto {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #f2f2f2;
+  padding: 20px;
+  max-width: 1000px; 
+  margin: 0 auto 30px;
+}
+
+.foto img {
+  border-radius: 8px;
+  width: 180px;
+}
+
+.foto .dados h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.foto .dados p {
+  margin: 5px 0;
+}
+
+
+nav {
+  max-width: 1000px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+
+.centro {
+  display: grid;
+  grid-template-columns: 1fr 2fr; 
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  align-items: start; 
+}
+
+
+.coluna.esquerda {
+  padding: 20px;
+}
+
+
+.coluna.direita {
+  padding: 20px;
+  border-left: 2px solid #ddd; 
+}
